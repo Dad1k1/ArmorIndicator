@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "armor_indicator",
+  "version": "${version}",
+  "name": "Armor Indicator",
+  "description": "Dual armor durability HUD — yours and your opponent's.",
+  "authors": [],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "org.dad1k1.armor_indicator.client.Armor_indicatorClient"
+    ],
+    "main": [
+      "org.dad1k1.armor_indicator.Armor_indicator"
+    ],
+    "modmenu": [
+      "org.dad1k1.armor_indicator.integration.ModMenuIntegration"
+    ]
+  },
+  "mixins": [
+    "armor_indicator.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  },
+  "suggests": {
+    "modmenu": "*"
+  }
+}
