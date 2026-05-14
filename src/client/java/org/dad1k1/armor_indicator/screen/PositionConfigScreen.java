@@ -38,7 +38,7 @@ public class PositionConfigScreen extends Screen {
 
     @Override
     public void render(DrawContext context, int mouseX, int mouseY, float delta) {
-        renderBackground(context, mouseX, mouseY, delta);
+        super.renderBackground(context, mouseX, mouseY, delta);
 
         ModConfig cfg = ModConfig.getInstance();
         MinecraftClient mc = MinecraftClient.getInstance();
